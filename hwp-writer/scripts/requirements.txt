@@ -1,0 +1,5 @@
+lxml>=5.2,<7
+pywin32>=306
+pdfminer.six>=20240706
+pillow>=10.3,<14
+pypdfium2>=4.30,<6
